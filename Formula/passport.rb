@@ -1,25 +1,25 @@
 class Passport < Formula
   desc "A secure password manager for macOS (GUI + CLI)"
   homepage "https://github.com/Buct0r/PassPort"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Buct0r/PassPort/releases/download/v0.2.0/PassPort-gui-0.2.0-darwin-arm64.tar.gz"
-      sha256 "07cfaf16e588605e772aea3d47cd0a321567a50c70f1e1e53a180fdaed829a17"
+      url "https://github.com/Buct0r/PassPort/releases/download/v0.3.0/PassPort-gui-0.3.0-darwin-arm64.tar.gz"
+      sha256 "257d79c29d0beb6f4b8f541c1637c88654a7fe7c0a981ba48431c7d9c681230f"
 
       resource "cli" do
-        url "https://github.com/Buct0r/PassPort/releases/download/v0.2.0/PassPort-cli-0.2.0-darwin-arm64.tar.gz"
-        sha256 "5190cd4d50a3ccb9124e444850ce9882a5d6c272fabba68a1a4763eaa55933bd"
+        url "https://github.com/Buct0r/PassPort/releases/download/v0.3.0/PassPort-cli-0.3.0-darwin-arm64.tar.gz"
+        sha256 ""
       end
     else
-      url "https://github.com/Buct0r/PassPort/releases/download/v0.2.0/PassPort-gui-0.2.0-darwin-amd64.tar.gz"
-      sha256 "443573c96ead2c1afaa5380ef7a812571158b9044b494333c0b81f5df25673fd"
+      url "https://github.com/Buct0r/PassPort/releases/download/v0.3.0/PassPort-gui-0.3.0-darwin-amd64.tar.gz"
+      sha256 "d23806c29480258eeab36043cae9ea2b08fc957fce60984c90d32d0d894f3046"
 
       resource "cli" do
-        url "https://github.com/Buct0r/PassPort/releases/download/v0.2.0/PassPort-cli-0.2.0-darwin-amd64.tar.gz"
-        sha256 "5190cd4d50a3ccb9124e444850ce9882a5d6c272fabba68a1a4763eaa55933bd"
+        url "https://github.com/Buct0r/PassPort/releases/download/v0.3.0/PassPort-cli-0.3.0-darwin-amd64.tar.gz"
+        sha256 ""
       end
     end
   end
