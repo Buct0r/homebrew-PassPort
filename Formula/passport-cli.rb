@@ -1,22 +1,22 @@
 class PassportCli < Formula
   desc "A secure password manager CLI for macOS and Linux"
   homepage "https://github.com/Buct0r/PassPort"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Buct0r/PassPort/releases/download/v0.3.1/PassPort-cli-0.3.1-darwin-arm64.tar.gz"
-      sha256 "5b8645854c0294dff36181a4a6a0d21d4dd03e91b5dda5dc0b50fff0b233a036"
+      url "https://github.com/Buct0r/PassPort/releases/download/v0.4.0/PassPort-cli-0.4.0-darwin-arm64.tar.gz"
+      sha256 "cab7f362c209d993ba542c3a2ff768c1572f4b30057298d32b6e2462a9cfb7a8"
     else
-      url "https://github.com/Buct0r/PassPort/releases/download/v0.3.1/PassPort-cli-0.3.1-darwin-amd64.tar.gz"
-      sha256 "5b8645854c0294dff36181a4a6a0d21d4dd03e91b5dda5dc0b50fff0b233a036"
+      url "https://github.com/Buct0r/PassPort/releases/download/v0.4.0/PassPort-cli-0.4.0-darwin-amd64.tar.gz"
+      sha256 "cab7f362c209d993ba542c3a2ff768c1572f4b30057298d32b6e2462a9cfb7a8"
     end
   end
 
   on_linux do
-    url "https://github.com/Buct0r/PassPort/releases/download/v0.3.1/PassPort-cli-0.3.1-linux-amd64.tar.gz"
-    sha256 "5b8645854c0294dff36181a4a6a0d21d4dd03e91b5dda5dc0b50fff0b233a036"
+    url "https://github.com/Buct0r/PassPort/releases/download/v0.4.0/PassPort-cli-0.4.0-linux-amd64.tar.gz"
+    sha256 "cab7f362c209d993ba542c3a2ff768c1572f4b30057298d32b6e2462a9cfb7a8"
   end
 
   def install
