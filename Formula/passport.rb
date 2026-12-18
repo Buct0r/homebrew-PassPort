@@ -1,36 +1,36 @@
 class Passport < Formula
   desc "A secure password manager for macOS and Linux (GUI + CLI)"
   homepage "https://github.com/Buct0r/PassPort"
-  version "1.0.0"
+  version "1.0.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-gui-1.0.0-darwin-arm64.tar.gz"
-      sha256 "89072012b6d66fff312e15519470f51ed4c6da792885d9b7acaae94de926c167"
+      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-gui-1.0.2-darwin-arm64.tar.gz"
+      sha256 "f6a955fa319c8a822cb840430bda457291ac32208295f25af3ed76961d333f67"
 
       resource "cli" do
-        url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-cli-1.0.0-darwin-arm64.tar.gz"
-        sha256 "7910015f240cc110cdc6bd956b954451795b83cc212a8ce12daf99374384266a"
+        url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-cli-1.0.2-darwin-arm64.tar.gz"
+        sha256 "f6a955fa319c8a822cb840430bda457291ac32208295f25af3ed76961d333f67"
       end
     else
-      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-gui-1.0.0-darwin-amd64.tar.gz"
-      sha256 "1f2fccf1415c7fcb886e3a4a320e6850a81a99f2c9a791edadd8b7e7e78d5fbe"
+      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-gui-1.0.2-darwin-amd64.tar.gz"
+      sha256 "f6a955fa319c8a822cb840430bda457291ac32208295f25af3ed76961d333f67"
 
       resource "cli" do
-        url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-cli-1.0.0-darwin-amd64.tar.gz"
-        sha256 "7910015f240cc110cdc6bd956b954451795b83cc212a8ce12daf99374384266a"
+        url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-cli-1.0.2-darwin-amd64.tar.gz"
+        sha256 "f6a955fa319c8a822cb840430bda457291ac32208295f25af3ed76961d333f67"
       end
     end
   end
 
   on_linux do
-    url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-gui-1.0.0-linux-amd64.tar.gz"
-    sha256 "cec8b58475a3241412da19b0bb934c8f77ef8d637f187ee20521bbba548cf190"
+    url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-gui-1.0.2-linux-amd64.tar.gz"
+    sha256 "a2bbf41b57742b32211a92b6106ed8c30be5d441d8105597424f16e7391e18b2"
 
     resource "cli" do
-      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.0/PassPort-cli-1.0.0-linux-amd64.tar.gz"
-      sha256 "7910015f240cc110cdc6bd956b954451795b83cc212a8ce12daf99374384266a"
+      url "https://github.com/Buct0r/PassPort/releases/download/v1.0.2/PassPort-cli-1.0.2-linux-amd64.tar.gz"
+      sha256 "f6a955fa319c8a822cb840430bda457291ac32208295f25af3ed76961d333f67"
     end
   end
 
